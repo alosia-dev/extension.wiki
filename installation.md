@@ -1,7 +1,7 @@
 tuto installation : [ici](https://www.youtube.com/watch?v=YDBJHRtqbFI&t)
 
 
-# installation de l'extension:
+# installation de l'extension :
 
 1 :
 
